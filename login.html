@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login | E-Commerce</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="auth-container">
+    <h2>Login</h2>
+    <form>
+        <div class="input-group">
+            <label>username</label>
+            <input type="name" id="name" placeholder="Enter your username">
+            <p id="name-para"></p>
+        </div>
+
+        <div class="input-group">
+            <label>Password</label>
+            <input type="password" id="password" placeholder="Enter your password">
+            <span  class="eye-icon togglePassword">🙈</span>
+            <p id="password-para"></p>
+        </div>
+
+        <button type="submit" id="loginbtn" class="btn">Login</button>
+
+        <p class="switch-text">
+            New user? <a href="signup.html">Create an account</a>
+        </p>
+    </form>
+</div>
+<script src="../js/login.js"></script>
+</body>
+</html>

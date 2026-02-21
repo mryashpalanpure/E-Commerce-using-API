@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sign Up | E-Commerce</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <div class="auth-container">
+        <h2>Sign Up</h2>
+        <form>
+            <div class="input-group">
+                <label>Username</label>
+                <input type="text" id="name" placeholder="Enter your Username">
+                <p id="name-para"></p>
+            </div>
+
+            <div class="input-group">
+                <label>Email</label>
+                <input type="email" id="email" placeholder="Enter your email">
+                <p id="email-para"></p>
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" class="passwords" id="password" placeholder="Create strong password">
+                <span class="eye-icon togglePassword">🙈</span>
+                <p id="password-para"></p>
+            </div>
+
+            <div class="input-group">
+                <label>Confirm Password</label>
+                <input type="password" class="passwords"  id="confirmPass" placeholder="Confirm password">
+                <span class="eye-icon togglePassword" id="confirmToggle">🙈</span>
+                <p id="confirmpassword-para"></p>
+            </div>
+
+            <button type="submit" class="btn">Create Account</button>
+
+            <p class="switch-text">
+                Already have an account? <a href="login.html">Login</a>
+            </p>
+        </form>
+    </div>
+    <script src="../js/signup.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Shopping Cart | MyShop</title>
+    <link rel="stylesheet" href="../css/cart.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Your Cart</h1>
+        <div id="cart-container"></div>
+
+        <div class="total-section">
+            <h2 id="total-price">Total: ₹0</h2>
+            <div>
+                <button onclick="clearCart()">Clear Cart</button>
+                <button onclick="checkout()" class="checkout-btn">Buy Now</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/cart.js"></script>
+</body>
+</html>
